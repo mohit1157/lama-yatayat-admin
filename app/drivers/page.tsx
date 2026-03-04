@@ -119,7 +119,7 @@ export default function DriversPage() {
             <Button
               size="xs"
               className="bg-green-600 text-white hover:bg-green-700"
-              onClick={() => approveMutation.mutate(driver.id)}
+              onClick={() => approveMutation.mutate(driver.user_id)}
               disabled={approveMutation.isPending}
             >
               {approveMutation.isPending ? (
@@ -134,7 +134,7 @@ export default function DriversPage() {
             <Button
               size="xs"
               variant="destructive"
-              onClick={() => suspendMutation.mutate(driver.id)}
+              onClick={() => suspendMutation.mutate(driver.user_id)}
               disabled={suspendMutation.isPending}
             >
               {suspendMutation.isPending ? (
